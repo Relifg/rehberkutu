@@ -1,0 +1,123 @@
+export const PANO_THEMES = [
+  'Tümü',
+  'Sınav Kaygısı',
+  'Akran Zorbalığı',
+  'Dijital Denge',
+  'Verimli Çalışma',
+  'Duygusal Dayanıklılık',
+  'Veli İletişimi',
+];
+
+export const PANO_TEMPLATES = [
+  {
+    id: 'pano-1',
+    theme: 'Sınav Kaygısı',
+    audience: 'Ortaokul & Lise',
+    format: 'Okul Panosu',
+    title: 'Kaygın Düşmanın Değil, Pusulan Olsun!',
+    slogan: 'Sınav senin değerini değil, o günkü hazırlığını ölçer.',
+    accent: 'sage',
+    points: [
+      'Sınavdan bir gece önce yeni konu öğrenmek yerine zihnini dinlendir ve 8 saat uykunu al.',
+      'Kalbin hızlandığında 4 saniye nefes al – 4 saniye tut – 4 saniye ver kuralını uygula.',
+      'Zor bir soruda takıldığında işaret koyup geçmek, zamanı senin lehine çevirir.',
+      'İç sesini değiştir: "Ya yapamazsam?" yerine "Elimden gelenin en iyisini yapacağım." de.',
+    ],
+    footerCallout: 'Destek almak istersen Okul Rehberlik Servisi her zaman kapısı açık seni bekliyor.',
+  },
+  {
+    id: 'pano-2',
+    theme: 'Akran Zorbalığı',
+    audience: 'İlkokul & Ortaokul',
+    format: 'Koridor Afişi',
+    title: 'Zorbalığa Seyirci Kalma, Güvenli Okulun Parçası Ol!',
+    slogan: 'İki taraf da gülüyorsa şaka, biri üzülüyorsa zorbalıktır.',
+    accent: 'terracotta',
+    points: [
+      'Alay etmek, dışlamak, lakap takmak veya izinsiz eşya almak şaka değil, akran zorbalığıdır.',
+      'Rahatsız olduğunda sakin ve net bir sesle: "Dur, bundan hoşlanmıyorum!" diyerek sınırını çiz.',
+      'Bir arkadaşının zorbalığa uğradığını görürsen yalnız bırakma; yanında dur ve bir yetişkine haber ver.',
+      'Yardım istemek ispiyonculuk değil, kendini ve arkadaşını koruma cesaretidir.',
+    ],
+    footerCallout: 'Güvende hissetmediğin her an sınıf öğretmenine veya psikolojik danışmanına başvurabilirsin.',
+  },
+  {
+    id: 'pano-3',
+    theme: 'Dijital Denge',
+    audience: 'Tüm Kademeler',
+    format: 'El Broşürü',
+    title: 'Ekranı Sen Yönet, Ekran Seni Değil!',
+    slogan: 'Bildirimleri sustur, gerçek hayata bağlan.',
+    accent: 'navy',
+    points: [
+      'Ders çalışırken telefonu sessize alıp farklı bir odaya koymak odaklanmayı %40’a kadar artırır.',
+      'Uyumadan 45 dakika önce ekranı kapatmak melatonin salgılanmasını ve derin uykuyu destekler.',
+      'Dijital ortamda da gerçek hayattaki nezaket kuralları geçerlidir: Kişisel bilgilerini ve şifrelerini paylaşma.',
+      'Her gün en az 1 saat "Ekransız Aile ve Hobi Zamanı" belirle.',
+    ],
+    footerCallout: 'Haftalık ekran süreni kontrol et: Kazandığın her 30 dakika yeni bir beceriye dönüşebilir.',
+  },
+  {
+    id: 'pano-4',
+    theme: 'Verimli Çalışma',
+    audience: 'Ortaokul & Lise',
+    format: 'Sınıf Panosu',
+    title: 'Çok Değil, Akıllı Çalış: 4 Altın Kural',
+    slogan: 'Küçük ama düzenli adımlar, son gece maratonlarından güçlüdür.',
+    accent: 'sage',
+    points: [
+      'Pomodoro Tekniği: 25 dakika kesintisiz odak + 5 dakika ekransız mola ile zihnini taze tut.',
+      'Sadece okuyarak geçme; konuyu kendi cümlelerinle özetle veya bir arkadaşına anlatır gibi sesli tekrar et.',
+      'Haftalık çalışma planına mutlaka dinlenme, spor ve sevdiğin etkinlikler için boşluk bırak.',
+      'Ertelediğin derse "Sadece 5 dakika bakacağım" kuralıyla başla; başlamanın yarısı bitirmektir.',
+    ],
+    footerCallout: 'Kişisel çalışma programı hazırlamak için Rehberlik Servisinden randevu alabilirsin.',
+  },
+  {
+    id: 'pano-5',
+    theme: 'Duygusal Dayanıklılık',
+    audience: 'Tüm Kademeler',
+    format: 'Duygu Köşesi',
+    title: 'Her Duygu Misafirdir: Hislerini Fark Et, İfade Et',
+    slogan: 'Üzülmek, öfkelenmek veya yorulmak insan olmanın doğal bir parçasıdır.',
+    accent: 'amber',
+    points: [
+      'Duyguları "iyi" veya "kötü" diye etiketleme; her duygu bize ihtiyacımız hakkında bir mesaj taşır.',
+      'Öfkelendiğinde tepki vermeden önce 10’a kadar say ve ortamdan kısa bir mola al.',
+      'Haftada 3 kez seni iyi hissettiren küçük anları "Şükran / İyi Oluş Defteri"ne not et.',
+      'Kendine en yakın arkadaşına davrandığın kadar şefkatli davran: Hata yapmak öğrenmenin adımıdır.',
+    ],
+    footerCallout: 'Bugün nasıl hissediyorsun? Konuşmak istediğinde Rehberlik Servisi yanında.',
+  },
+  {
+    id: 'pano-6',
+    theme: 'Veli İletişimi',
+    audience: 'Veliler İçin',
+    format: 'Veli Broşürü',
+    title: 'Çocuğunuzla Bağı Güçlendiren 5 İletişim Anahtarı',
+    slogan: 'Dinlenildiğini hisseden çocuk, anlatmaya ve gelişmeye açık olur.',
+    accent: 'terracotta',
+    points: [
+      '"Okul nasıldı?" gibi tek kelimelik sorular yerine "Bugün seni en çok ne güldürdü?" gibi açık uçlu sorular sorun.',
+      'Sadece sonuca (notlara) değil, gösterdiği çabaya ve sürece odaklanan geri bildirimler verin.',
+      'Çocuğunuzu akranları veya kardeşleriyle kıyaslamak yerine kendi önceki gelişimiyle değerlendirin.',
+      'Günde en az 15 dakika telefonsuz, göz teması kurarak "kaliteli birlikte zaman" ayırın.',
+      'Sınırlar koyarken tutarlı ve sakin olun; sevginizin başarıdan bağımsız olduğunu sıkça hissettirin.',
+    ],
+    footerCallout: 'Okul Psikolojik Danışma ve Rehberlik Servisi — Aile Danışmanlığı Bilgilendirme Serisi',
+  },
+];
+
+export function formatPanoCopyText(pano) {
+  const bullets = pano.points.map((p, idx) => `${idx + 1}. ${p}`).join('\n');
+  return [
+    `📌 ${pano.title.toUpperCase()}`,
+    `“${pano.slogan}”`,
+    `Hedef Kitle: ${pano.audience} | Format: ${pano.format}`,
+    '',
+    bullets,
+    '',
+    `💬 ${pano.footerCallout}`,
+    '— RehberKutu Pano & Broşür Köşesi',
+  ].join('\n');
+}
